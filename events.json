@@ -30,5 +30,13 @@
   "level": "success",
   "kind": "chart_open",
   "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797456633290-actions",
+  "t": "2026-12-16T21:30:33Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
  }
 ]
