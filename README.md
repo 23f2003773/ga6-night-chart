@@ -13,8 +13,7 @@ with no laptop needed. When the chart opens it:
 4. commits and pushes them, then submits the **commit permalink** to the grader,
 5. retries up to 8 times while the chart stays open, and stops at a full mark.
 
-Live dashboard for this copy: **https://atul1226.in/ga6-night-chart/**
-(also `https://atulpandey1226.github.io/ga6-night-chart/`)
+Live dashboard for this copy: **https://23f2003773.github.io/ga6-night-chart/**
 
 > **Easiest way: let an AI agent do it.** Paste the prompt from **[PROMPT.md](PROMPT.md)** into
 > Claude Code, Codex or a similar agent. It follows **[AGENTS.md](AGENTS.md)** from start to end
@@ -133,13 +132,13 @@ REPO="$OWNER/$NAME"; echo "$REPO"
 **4.2 Make a clean copy that points at your repo**
 
 ```bash
-git clone --depth 1 https://github.com/Atulpandey1226/ga6-night-chart.git "$NAME"
+git clone --depth 1 https://github.com/23f2003773/ga6-night-chart.git "$NAME"
 cd "$NAME" && rm -rf .git
 : > logs.txt                                             # empty activity log
 echo '[]' > events.json                                  # empty alert feed
 printf '{"paused": false, "by": "setup", "at": "%s"}\n' "$(date -u +%FT%TZ)" > control.json
 rm -f status.json report.json extract.txt                # written by the watcher
-sed -i "s#Atulpandey1226/ga6-night-chart#$REPO#g" app.js check.sh   # dashboard + health check use your repo
+sed -i "s#23f2003773/ga6-night-chart#$REPO#g" app.js check.sh   # dashboard + health check use your repo
 grep -n "const REPO" app.js                              # must show your repo
 ```
 

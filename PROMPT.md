@@ -38,13 +38,13 @@ with your agent.
 ```text
 You are setting up and verifying my GA6 "The chart without a CSV" watcher (IIT Madras TDS,
 question q-night-chart-server) from start to end, using the public template repo
-https://github.com/Atulpandey1226/ga6-night-chart .
+https://github.com/23f2003773/ga6-night-chart .
 
 FIRST, read these files from that repo completely and follow them exactly:
   - AGENTS.md            (gated runbook: do the steps in order, run every "Verify", never skip one)
   - README.md            (context, troubleshooting)
   - deploy/aws/README.md (only if I choose the AWS server)
-Fetch them with: curl -fsSL https://raw.githubusercontent.com/Atulpandey1226/ga6-night-chart/main/<file>
+Fetch them with: curl -fsSL https://raw.githubusercontent.com/23f2003773/ga6-night-chart/main/<file>
 
 HOW TO WORK
 1. Before you start, ask me two things in ONE message:
@@ -99,7 +99,7 @@ FINISH (AGENTS.md 5.3)
 **After setup**, to check on it later, give the agent:
 
 ```text
-Read https://raw.githubusercontent.com/Atulpandey1226/ga6-night-chart/main/AGENTS.md section 6 and
+Read https://raw.githubusercontent.com/23f2003773/ga6-night-chart/main/AGENTS.md section 6 and
 check my watcher repo <owner/name>: run check.sh, look in the logs for any chart opening,
 submission, score or error, and fix anything that is not HEALTHY. Ask me for a credential only if
 a fix needs one (e.g. an expired GA6 token: give me the console snippet from AGENTS.md section 3) and never print it back.

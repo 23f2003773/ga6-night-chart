@@ -5,8 +5,8 @@
 # Exit code: 0 = healthy/solved, 1 = something needs attention.
 set -uo pipefail
 
-REPO="${REPO:-Atulpandey1226/ga6-night-chart}"
-PAGE_URL="${PAGE_URL:-https://atul1226.in/ga6-night-chart/}"
+REPO="${REPO:-23f2003773/ga6-night-chart}"
+PAGE_URL="${PAGE_URL:-https://23f2003773.github.io/ga6-night-chart/}"
 RAW="https://raw.githubusercontent.com/$REPO/main"
 CLOSE_IST="2026-12-20 23:59:59 +0530"
 

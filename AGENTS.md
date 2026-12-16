@@ -102,15 +102,15 @@ gh repo view "$REPO" >/dev/null 2>&1 && echo "EXISTS: ask the user before reusin
 that repo instead (section 6).
 
 ```bash
-cd ~ && git clone --depth 1 https://github.com/Atulpandey1226/ga6-night-chart.git "$NAME" && cd "$NAME" && rm -rf .git
+cd ~ && git clone --depth 1 https://github.com/23f2003773/ga6-night-chart.git "$NAME" && cd "$NAME" && rm -rf .git
 : > logs.txt; echo '[]' > events.json
 printf '{"paused": false, "by": "setup", "at": "%s"}\n' "$(date -u +%FT%TZ)" > control.json
 rm -f status.json report.json extract.txt
-sed -i "s#Atulpandey1226/ga6-night-chart#$REPO#g" app.js check.sh
+sed -i "s#23f2003773/ga6-night-chart#$REPO#g" app.js check.sh
 grep -c "$REPO" app.js check.sh
 ```
 
-**Verify:** both counts are ≥ 1, and `grep -rn "Atulpandey1226/ga6-night-chart" app.js check.sh`
+**Verify:** both counts are ≥ 1, and `grep -rn "23f2003773/ga6-night-chart" app.js check.sh`
 prints nothing.
 
 ```bash
