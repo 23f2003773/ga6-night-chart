@@ -6,12 +6,15 @@ checks every **30 seconds**. This watcher checks on the same 30-second schedule,
 with no laptop needed. When the chart opens it:
 
 1. opens `/questionData` in headless Chromium (Playwright),
-2. reads the chart's data (Chart.js / Plotly / ECharts / Highcharts, SVG/DOM, hover tooltips, JSON
-   responses). If fewer than 3 date codes are found, it asks an LLM to read the screenshot
-   (Claude Code CLI first, then Gemini),
+2. reads every plotted value, whatever the chart type (line, bar, ...) and whatever labels it uses,
+   in layers: chart-library data (Chart.js / Plotly / ECharts / Highcharts, SVG/D3, inline scripts,
+   JSON/CSV responses), then hover tooltips (DOM and canvas-drawn), then the screenshot + page text
+   read by an AI (Claude Code CLI, then Gemini with a model picked from your key's model list),
 3. writes `report.json` (`{"assignment": "...", "values": {"D01": 12345, ...}}`) plus `extract.txt`,
 4. commits and pushes them, then submits the **commit permalink** to the grader,
-5. retries up to 8 times while the chart stays open, and stops at a full mark.
+5. retries every 2 minutes for as long as the chart stays open, and stops at a full mark. A failed or
+   incomplete read commits a redacted `diagnostics/` bundle (page text, chart HTML, JSON/CSV
+   responses, screenshot); it is refused if the email or quizSign survives redaction.
 
 Live dashboard for this copy: **https://23f2003773.github.io/ga6-night-chart/**
 

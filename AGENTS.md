@@ -234,7 +234,7 @@ After any fix, run check.sh again. **Verify:** HEALTHY.
 
 1. Edit in a clone, and run the tests on a copy:
    `PY=$PWD/.venv/bin/python; rm -rf /tmp/t && cp -r . /tmp/t && (cd /tmp/t && $PY tests/test_watcher.py)`.
-   **Verify:** `36/36 passed`. Chromium needs `install-deps`: run it on the server if your machine
+   **Verify:** `60/60 passed`. Chromium needs `install-deps`: run it on the server if your machine
    lacks sudo.
 2. Before committing, scan for leaks:
    `git diff --cached | grep -nE "quizSign=|github_pat_|ghp_|sk-ant-|AIza|@[a-z0-9.-]+\.(com|in)"`.

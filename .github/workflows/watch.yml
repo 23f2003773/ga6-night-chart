@@ -30,7 +30,11 @@ jobs:
           if [ "$(date -u +%s)" -lt "$(date -u -d '2026-12-20T18:30:00Z' +%s)" ]; then
             gh workflow run watch.yml --repo "${{ github.repository }}" || echo "could not queue successor"
           fi
+      # ref: main, not the commit this run was queued at (up to 6 h old): picks up code fixes and
+      # never rebases an old logs.txt over the newer one.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
