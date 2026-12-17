@@ -86,5 +86,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 11 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open"
+ },
+ {
+  "id": "1797540858463-actions",
+  "t": "2026-12-17T20:54:18Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 17 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open"
  }
 ]
