@@ -118,5 +118,13 @@
   "level": "error",
   "kind": "attempt_cap",
   "text": "All 8 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797469657796-actions",
+  "t": "2026-12-17T01:07:37Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "status_error",
+  "text": "3 status checks in a row failed (RuntimeError: status HTTP 500)"
  }
 ]
