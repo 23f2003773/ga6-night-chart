@@ -2685,3 +2685,30 @@
 2026-12-17 20:17:08 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
 2026-12-17 20:17:08 EVENT [error] attempt_failed: Attempt 1 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open
 2026-12-17 20:17:09 diagnostics written to diagnostics/20261217T201709Z/ (attempt 1 failed: RuntimeError: could not extract values (assignment='1e784baba1)
+2026-12-17 20:17:12 chart is OPEN (best so far 0, attempt 2)
+2026-12-17 20:18:03 extraction incomplete (assignment='1e784baba1e5cb81dbc34610', 0/6 values, 6 missing); asking the AI to read the screenshot
+2026-12-17 20:19:06 gemini gemini-flash-latest HTTP 503
+2026-12-17 20:19:10 gemini gemini-3.8-flash HTTP 503
+2026-12-17 20:19:13 gemini gemini-3.7-flash HTTP 503
+2026-12-17 20:19:13 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
+2026-12-17 20:19:13 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
+2026-12-17 20:19:14 chart is OPEN (best so far 0, attempt 3)
+2026-12-17 20:20:05 extraction incomplete (assignment='1e784baba1e5cb81dbc34610', 0/6 values, 6 missing); asking the AI to read the screenshot
+2026-12-17 20:20:07 gemini gemini-flash-latest HTTP 503
+2026-12-17 20:20:10 gemini gemini-3.8-flash HTTP 503
+2026-12-17 20:20:14 gemini gemini-3.7-flash HTTP 503
+2026-12-17 20:20:14 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
+2026-12-17 20:20:14 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
+2026-12-17 20:20:45 chart is OPEN (best so far 0); next attempt in 29s
+2026-12-17 20:21:15 chart is OPEN (best so far 0, attempt 4)
+2026-12-17 20:22:06 extraction incomplete (assignment='1e784baba1e5cb81dbc34610', 0/6 values, 6 missing); asking the AI to read the screenshot
+2026-12-17 20:23:36 gemini gemini-flash-latest error: TimeoutError
+2026-12-17 20:23:42 gemini gemini-3.8-flash HTTP 503
+2026-12-17 20:23:43 gemini gemini-3.7-flash HTTP 503
+2026-12-17 20:23:43 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
+2026-12-17 20:23:43 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
+2026-12-17 20:23:45 chart is OPEN (best so far 0, attempt 5)
+2026-12-17 20:24:35 extraction incomplete (assignment='1e784baba1e5cb81dbc34610', 0/6 values, 6 missing); asking the AI to read the screenshot
+2026-12-17 20:26:05 gemini gemini-flash-latest error: TimeoutError
+2026-12-17 20:27:10 gemini gemini-3.8-flash fallback: 6 values (bar chart)
+2026-12-17 20:27:10 read 6/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0, 'ai': 6}, chart=canvas, libs=[])
