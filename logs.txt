@@ -2722,3 +2722,20 @@
 2026-12-17 20:31:07 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
 2026-12-17 20:31:07 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
 2026-12-17 20:31:07 EVENT [error] attempt_failed: Attempt 6 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open
+2026-12-17 20:31:11 chart is OPEN (best so far 0, attempt 7)
+2026-12-17 20:32:01 extraction incomplete (assignment='1e784baba1e5cb81dbc34610', 0/6 values, 6 missing); asking the AI to read the screenshot
+2026-12-17 20:32:02 gemini gemini-flash-latest HTTP 503
+2026-12-17 20:32:04 gemini gemini-3.8-flash HTTP 503
+2026-12-17 20:32:07 gemini gemini-3.7-flash HTTP 503
+2026-12-17 20:32:07 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
+2026-12-17 20:32:07 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
+2026-12-17 20:32:38 chart is OPEN (best so far 0); next attempt in 33s
+2026-12-17 20:33:09 chart is OPEN (best so far 0); next attempt in 2s
+2026-12-17 20:33:12 chart is OPEN (best so far 0, attempt 8)
+2026-12-17 20:34:02 extraction incomplete (assignment='1e784baba1e5cb81dbc34610', 0/6 values, 6 missing); asking the AI to read the screenshot
+2026-12-17 20:35:32 gemini gemini-flash-latest error: TimeoutError
+2026-12-17 20:35:33 gemini gemini-3.8-flash HTTP 503
+2026-12-17 20:35:34 gemini gemini-3.7-flash HTTP 503
+2026-12-17 20:35:34 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
+2026-12-17 20:35:34 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
+2026-12-17 20:35:34 diagnostics written to diagnostics/20261217T203534Z/ (attempt 8 failed: RuntimeError: could not extract values (assignment='1e784baba1)

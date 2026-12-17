@@ -1,0 +1,51 @@
+{
+ "time": "20261217T203534Z",
+ "host": "actions",
+ "reason": "attempt 8 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)",
+ "chart_element": "canvas",
+ "libraries": [],
+ "labels": [
+  "D01",
+  "D02",
+  "D03",
+  "D04",
+  "D05",
+  "D06"
+ ],
+ "values": {},
+ "value_source": null,
+ "layers": {
+  "chart data": 0,
+  "tooltips": 0,
+  "page text": 0
+ },
+ "assignment": "1e784baba1e5cb81dbc34610",
+ "responses": [],
+ "canvas_text_sample": [
+  "#clear",
+  "0k",
+  "25k",
+  "50k",
+  "75k",
+  "100k",
+  "D01",
+  "D02",
+  "D03",
+  "D04",
+  "D05",
+  "D06"
+ ],
+ "chart_library_data": {},
+ "ai_replies": [
+  {
+   "who": "gemini gemini-3.8-flash",
+   "http": 503,
+   "reply": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  {
+   "who": "gemini gemini-3.7-flash",
+   "http": 503,
+   "reply": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  }
+ ]
+}
