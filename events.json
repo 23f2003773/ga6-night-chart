@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797542066851-actions",
-  "t": "2026-12-17T21:14:26Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "attempt_failed",
-  "text": "Attempt 27 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open"
- },
- {
   "id": "1797542670555-actions",
   "t": "2026-12-17T21:24:30Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "success",
   "kind": "done",
   "text": "Full mark recorded (score 1). Watcher stopped."
+ },
+ {
+  "id": "1797545220108-actions",
+  "t": "2026-12-17T22:07:00Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]
