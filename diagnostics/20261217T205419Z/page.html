@@ -1,0 +1,41 @@
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revenue observatory · TDS</title>
+<style>
+:root{color-scheme:light dark;--accent:#067c79;--panel:#f2f6f4;--ink:#163734} @media(prefers-color-scheme:dark){:root{--accent:#57d7c6;--panel:#172a29;--ink:#e3f7f3}}
+body{font-family:Georgia,serif;max-width:900px;margin:2rem auto;padding:0 1rem} h1{font-weight:normal;font-size:clamp(1.8rem,5vw,3rem);margin:.4rem 0}
+small{letter-spacing:.12em;text-transform:uppercase} #panel{background:var(--panel);color:var(--ink);padding:1rem;border-radius:.6rem}
+canvas{width:100%;height:auto;display:block} #tooltip{min-height:3rem;display:flex;align-items:center;gap:1rem} #tooltip img{border-radius:4px}
+button{font:inherit;margin:.15rem;padding:.35rem .55rem;cursor:pointer} button:focus-visible{outline:3px solid var(--accent)} code{overflow-wrap:anywhere}
+</style></head><body><small>Revenue observatory / confidential assessment</small><h1>Daily revenue</h1>
+<p>Select a week to see its dates. Click a bar or date to see the exact value. Report all dates from both weeks. Values are whole dollars, not rounded axis estimates.</p>
+<p>Assignment ID: <code>1e784baba1e5cb81dbc34610</code> · Deadline: 18/12/2026, 04:43:00 IST</p>
+<section id="panel"><label for="range">Week</label> <select id="range"><option value="0">Week 1</option><option value="1">Week 2</option></select><canvas width="840" height="360" tabindex="0" aria-label="Interactive revenue chart; use left and right arrows or date buttons" data-ga6="c75vwgr0"></canvas>
+<div id="dates" aria-label="Dates"><button type="button">D01</button><button type="button">D02</button><button type="button">D03</button><button type="button">D04</button><button type="button">D05</button><button type="button">D06</button></div><div id="tooltip" role="status">Select a point.</div></section>
+<script type="module">
+const {type,points}={"type":"bar","points":[{"label":"D01","bucket":11,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAbElEQVR4nO2VMQ4AIAgD/f+ndXARKGhMHCywCZRLGtTWH0cBkgCaDFFejqrBk2gVC0B1rCMgKZookcSAmQxKMGNVNAC7gud2xyoOALQeXtRgoT0VK8BzHE7fqCgAJy+79ffyw/kT8DQKkAAwAEc9vMIfo4y8AAAAAElFTkSuQmCC"},{"label":"D02","bucket":13,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAaElEQVR4nO2VUQoAIAhDu/+lC4JElolEQqj+abIHc1DrzlWAPIC2Clqa3O2EAfBeMHG+gop9Jw/AMoHzBANYArer78EVYFEARsdP1yJRgGUDKGkG3+MByD6upUy4488+nO8BflWABIAB/6uP74B9fCQAAAAASUVORK5CYII="},{"label":"D03","bucket":7,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAVElEQVR4nO2SwQoAIAhD/f+frkuRgkkYXtx2HBsPxmQUiwAQgCgt1yqRObEWADPZjkazXjJuiwAcQHBB3Y8zfqsLINjx0yEABPByuJzTBlAqAgAAE5XgfgHE3ZUCAAAAAElFTkSuQmCC"},{"label":"D04","bucket":6,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAZUlEQVR4nO2VSwoAIAhEu/+lC9pkfspFQji6VMcHo1TrwVEAEEAjsQq3jFeVArBZNmtMo2Y8KgQAMxQZIE9Qlckp1pnmA0g3Gcxy/7yV3ACl1ZiOAPC87LSH7unZh/M3IDQKAAAYDxmP76hp6OcAAAAASUVORK5CYII="},{"label":"D05","bucket":18,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAATElEQVR4nGP4T2MwasHIsYABBhASpIvAuSiCw8ICND1UEUGJg1ELRoAFEDnqJtNhZgG14gAZ0CQnj1owiC0Y+vmAHhbQDoxaMAIsAADElFolv5uEtwAAAABJRU5ErkJggg=="},{"label":"D06","bucket":10,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAZ0lEQVR4nO2VwQoAIAhD/f+friAoWLnw0KGZp5S1J2Rl5XJ8QDaA2UzbuodXGSnI0EcIAJtBvVZ4Z3oAcAkBDmIJgOdL5pK4qwK8O8mHcj2MTVsSAOIVAsRe0/cBx/8gJ+BGfEACQAUBMtenm+W1eQAAAABJRU5ErkJggg=="},{"label":"D07","bucket":14,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAZ0lEQVR4nO2VOwoAIAxDvf+ldRA/JGIFKWjbbsaYNxhoysoTAD+A1GZckFJFNnQbHC0BIIWD5kRwsh9feQIsnaJoBrCp6R7APV7X9H/AYQTHgVn+5AAYBRzuA7G1twvnbYDeBMABoAAMtvKMxKCJ/QAAAABJRU5ErkJggg=="},{"label":"D08","bucket":12,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAWElEQVR4nO3SMQ4AIAgDQP//aV1ckIbUgaWUTSFcAqzdHAaGACvGTcQn84P7qADv4GIXsgZmDUAgpFSArxPMNRUmAeTx1Tso9gFSBmYAzJnyP5JAaxgYABwps6HdeVYzbgAAAABJRU5ErkJggg=="},{"label":"D09","bucket":17,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAYUlEQVR4nGP4T2MwasHIsYABBtC4WEUwBRHGYYoMCwvQVKAHIlgElzh+NSPcAiLVDA8LIHL4ExxmGsV0E1Y1w8MCYuIAfwLFwx7hFqBJDWMLSK0PSKshhosFtAOjFowACwDnu4/vZF2UNQAAAABJRU5ErkJggg=="},{"label":"D10","bucket":4,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAZ0lEQVR4nO2UMRIAIQgD+f+n71pNomhhYZBKGcjOaCC+w/EApQAR3bkNSHb9dIUaGwB3ggTgZZeucQHwa7LWXGgE9gakFpQA+DNjQCo0mv9Vm1YFbEzybQCxx5VruSbPuADOxQMUAPyKUPuDHotWcwAAAABJRU5ErkJggg=="},{"label":"D11","bucket":20,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAXElEQVR4nGP4T2MwasHIsYABBhASZIlABIefBWh6yBBBs3KEWwA3AqsFmOLDwwLkBIdmEDIXkyQnHwxZC4iJA6yWYRo6ki0gKDK8LcBMcFQTGS4W0A6MWjACLAAAB2mY5g3eJ3UAAAAASUVORK5CYII="},{"label":"D12","bucket":14,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAhCAAAAAAD9/EtAAAAZklEQVR4nO2SMQ4AIAgD/f+ndVKRKsGBpcCExXrEtPXgKkAeQJu1B//KOh4iBUB61lXVe5TrC3kAOFVf/7SzAIwIvswSYyxEA/AEDnsFu9szAawssgNkKDGmmFoUrf1YAHFVgASAAQoSqtQoEDqeAAAAAElFTkSuQmCC"}]};
+const canvas=document.querySelector("canvas"),ctx=canvas.getContext("2d"),tip=document.querySelector("#tooltip"),dates=document.querySelector("#dates");
+let selected=-1, visible=points;
+const range=document.querySelector("#range");
+const xs=()=>visible.map((_,i)=>70+i*780/visible.length),ys=()=>visible.map(p=>310-p.bucket*13);
+function draw(){
+ const xPoints=xs(),yPoints=ys();
+ const style=getComputedStyle(document.documentElement),ink=style.getPropertyValue("--ink"),accent=style.getPropertyValue("--accent");
+ ctx.clearRect(0,0,840,360);ctx.font="14px sans-serif";ctx.strokeStyle=ink;ctx.fillStyle=ink;ctx.globalAlpha=.35;
+ for(let j=0;j<=4;j++){const y=310-j*65;ctx.beginPath();ctx.moveTo(55,y);ctx.lineTo(820,y);ctx.stroke();ctx.fillText(String(j*25)+"k",8,y+4)}
+ ctx.globalAlpha=1;ctx.strokeStyle=accent;ctx.lineWidth=3;
+ if(type==="line"){ctx.beginPath();xPoints.forEach((x,i)=>i?ctx.lineTo(x,yPoints[i]):ctx.moveTo(x,yPoints[i]));ctx.stroke()}
+ xPoints.forEach((x,i)=>{ctx.fillStyle=accent;if(type==="bar")ctx.fillRect(x-18,yPoints[i],36,310-yPoints[i]);else{ctx.beginPath();ctx.arc(x,yPoints[i],i===selected?9:5,0,Math.PI*2);ctx.fill()}ctx.fillStyle=ink;ctx.fillText(visible[i].label,x-13,338)});
+}
+function select(i){selected=Math.max(0,Math.min(visible.length-1,i));const p=visible[selected];const image=new Image();image.src=p.image;image.alt="Exact revenue shown in digits";tip.replaceChildren(document.createTextNode(p.label+" · USD"),image);draw()}
+function pointer(e){const b=canvas.getBoundingClientRect(),x=(e.clientX-b.left)*840/b.width;select(Math.round((x-70)/(780/visible.length)))}
+canvas.addEventListener("pointermove",pointer);canvas.addEventListener("click",pointer);
+canvas.addEventListener("keydown",e=>{if(["ArrowLeft","ArrowRight"].includes(e.key)){e.preventDefault();select(selected+(e.key==="ArrowRight"?1:-1))}});
+function changeRange(){
+ const size=type==="bar"?6:type==="scatter"?4:12, offset=Number(range?.value||0)*size;
+ visible=points.slice(offset,offset+size);selected=-1;
+ dates.replaceChildren();tip.textContent="Select a point.";
+ visible.forEach((p,i)=>{const b=document.createElement("button");b.type="button";b.textContent=p.label;b.addEventListener("click",()=>select(i));dates.append(b)});draw();
+}
+range?.addEventListener("change",changeRange);changeRange();
+matchMedia("(prefers-color-scheme:dark)").addEventListener("change",draw);
+</script></body></html>

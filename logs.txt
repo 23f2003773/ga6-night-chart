@@ -2812,3 +2812,4 @@
 2026-12-17 20:54:18 read 0/6 values (assignment='1e784baba1e5cb81dbc34610', layers={'chart data': 0, 'tooltips': 0, 'page text': 0}, chart=canvas, libs=[])
 2026-12-17 20:54:18 attempt failed: RuntimeError could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0)
 2026-12-17 20:54:18 EVENT [error] attempt_failed: Attempt 17 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open
+2026-12-17 20:54:19 diagnostics written to diagnostics/20261217T205419Z/ (attempt 17 failed: RuntimeError: could not extract values (assignment='1e784baba)
