@@ -3038,3 +3038,6 @@
 2026-12-17 21:42:37 diagnostics written to diagnostics/20261217T214237Z/ (attempt 41 failed: RuntimeError: could not extract values (assignment='1e784baba)
 2026-12-17 21:43:10 full mark already recorded - nothing to do
 2026-12-17 21:43:10 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:43:58 [actions] polling /night-chart-status every 30s for 21000s; while a chart is open, an attempt every 120s (standby while AWS is live)
+2026-12-17 21:43:59 gemini: key can call 52 models; will use gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash
+2026-12-17 21:43:59 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
