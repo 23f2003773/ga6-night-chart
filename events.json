@@ -70,5 +70,13 @@
   "level": "warn",
   "kind": "graded",
   "text": "Submitted 6 values: 0/12 exact, best mark 0"
+ },
+ {
+  "id": "1797539467978-actions",
+  "t": "2026-12-17T20:31:07Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 6 failed: RuntimeError: could not extract values (assignment='1e784baba1e5cb81dbc34610', labels=6, values=0); retrying every 2 min while the chart is open"
  }
 ]
