@@ -3363,3 +3363,6 @@
 2026-12-17 22:37:51 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
 2026-12-17 22:37:54 full mark already recorded - nothing to do
 2026-12-17 22:37:54 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 22:38:46 [actions] polling /night-chart-status every 30s for 21000s; while a chart is open, an attempt every 120s (standby while AWS is live)
+2026-12-17 22:38:46 gemini: key can call 52 models; will use gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash
+2026-12-17 22:38:47 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
