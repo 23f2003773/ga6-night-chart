@@ -1487,3 +1487,6 @@
 2026-12-17 01:09:11 status error: RuntimeError status HTTP 500
 2026-12-17 01:09:42 status error: RuntimeError status HTTP 500
 2026-12-17 01:10:12 status error: RuntimeError status HTTP 500
+2026-12-17 01:10:44 status error: RuntimeError status HTTP 500
+2026-12-17 01:11:15 status error: RuntimeError status HTTP 500
+2026-12-17 01:11:45 EVENT [info] status_ok: GA6 status checks are working again
